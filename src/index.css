@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold: #c9a227;
+  --color-gold-light: #d4af37;
+  --color-gold-dark: #9a7b0a;
+  --color-amber: #f59e0b;
+  --color-charcoal: #0f0f0f;
+  --color-charcoal-light: #1a1a1a;
+  --color-charcoal-lighter: #2d2d2d;
+  --font-display: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  --font-body: "Lato", "Open Sans", system-ui, sans-serif;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/cormorantgaramond/v16/co3YmX5slCNuHLi8bLeY9MK7whWMhyjQAllvuQ.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Lato";
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url("https://fonts.gstatic.com/s/lato/v24/S6uyw4BMUTPHjx4wXiWtFCc.woff2") format("woff2");
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background-color: var(--color-charcoal);
+  color: #e5e5e5;
+  overflow-x: hidden;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes bounce-slow {
+  0%, 100% { transform: translate(-50%, 0); }
+  50% { transform: translate(-50%, 10px); }
+}
+
+.animate-fade-in { animation: fade-in 1s ease-out 0.3s both; }
+.animate-slide-up { animation: slide-up 1s ease-out 0.5s both; }
+.animate-fade-in-delay { animation: fade-in 1s ease-out 0.8s both; }
+.animate-fade-in-more { animation: fade-in 1s ease-out 1.1s both; }
+.animate-bounce-slow { animation: bounce-slow 2s ease-in-out infinite; }
+
+.font-display {
+  font-family: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+}
